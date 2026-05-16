@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Old_Territory_Code__c</fullName>
+    <label>Old Territory Code</label>
+    <type>Text</type>
+    <trackFeedHistory>false</trackFeedHistory>
+    <description>From 2014 territory model</description>
+    <length>20</length>
+</CustomField>

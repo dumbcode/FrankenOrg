@@ -1,0 +1,61 @@
+Name,AccountId,StageName,CloseDate,Amount,Probability,Type,LeadSource,Description,NextStep,Legacy_Probability_Override__c,Old_Forecast_Category__c,Temp_Discount__c,Migration_Source__c
+Enterprise Deal 0,[ACCOUNT_NAME: Meridian Health Systems],Prospecting,2022-03-15,100000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 1,[ACCOUNT_NAME: Meridian Health Systems],Qualification,2023-08-01,105000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 2,[ACCOUNT_NAME: Meridian Health Systems],Prospecting,2022-03-15,110000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 3,[ACCOUNT_NAME: Meridian Health Systems],Qualification,2023-08-01,115000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 4,[ACCOUNT_NAME: Meridian Health Systems],Prospecting,2022-03-15,120000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 5,[ACCOUNT_NAME: Meridian Health Systems],Qualification,2023-08-01,125000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 6,[ACCOUNT_NAME: Meridian Health Systems],Prospecting,2022-03-15,130000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 7,[ACCOUNT_NAME: Meridian Health Systems],Qualification,2023-08-01,135000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 8,[ACCOUNT_NAME: Meridian Health Systems],Qualification,2026-06-15,0,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 9,[ACCOUNT_NAME: Meridian Health Systems],Needs Analysis,2026-06-15,,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 10,[ACCOUNT_NAME: Meridian Health Systems],Proposal/Price Quote,2026-06-15,0,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 11,[ACCOUNT_NAME: Meridian Health Systems],Negotiation/Review,2026-06-15,,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 12,[ACCOUNT_NAME: Meridian Health Systems],Closed Won,2026-06-15,0,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 13,[ACCOUNT_NAME: Meridian Health Systems],Closed Lost,2026-06-15,,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 14,[ACCOUNT_NAME: Meridian Health Systems],Needs Analysis,2020-12-31,170000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 15,[ACCOUNT_NAME: Meridian Health Systems],Needs Analysis,2020-12-31,175000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 16,[ACCOUNT_NAME: Meridian Health Systems],Needs Analysis,2020-12-31,180000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 17,[ACCOUNT_NAME: Meridian Health Systems],Needs Analysis,2020-12-31,185000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 18,[ACCOUNT_NAME: Meridian Health Systems],Needs Analysis,2020-12-31,190000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 19,[ACCOUNT_NAME: Meridian Health Systems],Proposal/Price Quote,2026-06-15,195000,0,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 20,[ACCOUNT_NAME: Meridian Health Systems],Proposal/Price Quote,2026-06-15,200000,0,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 21,[ACCOUNT_NAME: Meridian Health Systems],Proposal/Price Quote,2026-06-15,205000,0,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 22,[ACCOUNT_NAME: Meridian Health Systems],Proposal/Price Quote,2026-06-15,210000,0,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+TBD,[ACCOUNT_NAME: Meridian Health Systems],Needs Analysis,2026-06-15,215000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Untitled,[ACCOUNT_NAME: Meridian Health Systems],Proposal/Price Quote,2026-06-15,220000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+New Opportunity,[ACCOUNT_NAME: Meridian Health Systems],Negotiation/Review,2026-06-15,225000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 26,[ACCOUNT_NAME: Meridian Health Systems],Closed Won,2026-06-15,230000,50,,,See email thread from 2021,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 27,[ACCOUNT_NAME: Meridian Health Systems],Closed Lost,2026-06-15,235000,50,,,Ask Sarah - she knows the context,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 28,[ACCOUNT_NAME: Meridian Health Systems],Prospecting,2026-06-15,240000,50,,,See email thread from 2021,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 29,[ACCOUNT_NAME: Meridian Health Systems],Qualification,2026-06-15,245000,50,,,Ask Sarah - she knows the context,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 30,[ACCOUNT_NAME: Meridian Health Systems],Needs Analysis,2026-06-15,250000,50,,,See email thread from 2021,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 31,[ACCOUNT_NAME: Meridian Health Systems],Proposal/Price Quote,2026-06-15,255000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 32,[ACCOUNT_NAME: Meridian Health Systems],Negotiation/Review,2026-06-15,260000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 33,[ACCOUNT_NAME: Meridian Health Systems],Closed Won,2026-06-15,265000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 34,[ACCOUNT_NAME: Meridian Health Systems],Closed Lost,2026-06-15,270000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 35,[ACCOUNT_NAME: Meridian Health Systems],Prospecting,2026-06-15,275000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 36,[ACCOUNT_NAME: Meridian Health Systems],Qualification,2026-06-15,280000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 37,[ACCOUNT_NAME: Meridian Health Systems],Needs Analysis,2026-06-15,285000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 38,[ACCOUNT_NAME: Meridian Health Systems],Proposal/Price Quote,2026-06-15,290000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 39,[ACCOUNT_NAME: Meridian Health Systems],Negotiation/Review,2026-06-15,295000,50,,,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 40,[ACCOUNT_NAME: Meridian Health Systems],Closed Won,2026-06-15,300000,50,,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 41,[ACCOUNT_NAME: Meridian Health Systems],Closed Lost,2026-06-15,305000,50,,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 42,[ACCOUNT_NAME: Meridian Health Systems],Prospecting,2026-06-15,310000,50,,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 43,[ACCOUNT_NAME: Meridian Health Systems],Qualification,2026-06-15,315000,50,,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 44,[ACCOUNT_NAME: Meridian Health Systems],Needs Analysis,2026-06-15,320000,50,,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 45,[ACCOUNT_NAME: Meridian Health Systems],Proposal/Price Quote,2026-06-15,325000,50,,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 46,[ACCOUNT_NAME: Meridian Health Systems],Negotiation/Review,2026-06-15,330000,50,,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 47,[ACCOUNT_NAME: Meridian Health Systems],Closed Won,2026-06-15,335000,50,,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 48,[ACCOUNT_NAME: Meridian Health Systems],Closed Lost,2026-06-15,340000,50,New Customer,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 49,[ACCOUNT_NAME: Meridian Health Systems],Prospecting,2026-06-15,345000,50,New Customer,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 50,[ACCOUNT_NAME: Meridian Health Systems],Qualification,2026-06-15,350000,50,New Customer,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 51,[ACCOUNT_NAME: Meridian Health Systems],Needs Analysis,2026-06-15,355000,50,New Customer,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 52,[ACCOUNT_NAME: Meridian Health Systems],Proposal/Price Quote,2026-06-15,360000,50,New Customer,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 53,[ACCOUNT_NAME: Meridian Health Systems],Negotiation/Review,2026-06-15,365000,50,New Customer,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 54,[ACCOUNT_NAME: Meridian Health Systems],Closed Won,2026-06-15,370000,50,New Customer,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 55,[ACCOUNT_NAME: Meridian Health Systems],Closed Lost,2026-06-15,375000,50,New Customer,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 56,[ACCOUNT_NAME: Meridian Health Systems],Prospecting,2026-06-15,380000,50,New Customer,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 57,[ACCOUNT_NAME: Meridian Health Systems],Qualification,2026-06-15,385000,50,New Customer,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 58,[ACCOUNT_NAME: Meridian Health Systems],Needs Analysis,2026-06-15,390000,50,New Customer,Web,,Schedule follow-up,,Pipeline,,LegacyCRM
+Enterprise Deal 59,[ACCOUNT_NAME: Meridian Health Systems],Proposal/Price Quote,2026-06-15,395000,50,New Customer,Web,,Schedule follow-up,,Pipeline,,LegacyCRM

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>Cold storage for archived records from legacy systems.</description>
+    <enableActivities>true</enableActivities>
+    <label>Archive Data</label>
+    <nameField>
+        <label>Archive Data Name</label>
+        <type>Text</type>
+    </nameField>
+    <pluralLabel>Archive Data Records</pluralLabel>
+    <sharingModel>ReadWrite</sharingModel>
+</CustomObject>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account__c</fullName>
+    <label>Account</label>
+    <type>Lookup</type>
+    <trackFeedHistory>false</trackFeedHistory>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Legacy Invoices</relationshipLabel>
+    <relationshipName>Legacy_Invoices</relationshipName>
+    <deleteConstraint>SetNull</deleteConstraint>
+</CustomField>

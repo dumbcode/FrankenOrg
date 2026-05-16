@@ -1,0 +1,22 @@
+# Salesforce
+.sfdx/
+.sf/
+local/
+*.log
+scanner-baseline.html
+scanner-results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Secrets (never commit)
+.env
+*.pem
+auth-url.txt

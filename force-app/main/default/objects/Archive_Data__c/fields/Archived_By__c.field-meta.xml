@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Archived_By__c</fullName>
+    <label>Archived By</label>
+    <type>Text</type>
+    <trackFeedHistory>false</trackFeedHistory>
+    <length>100</length>
+</CustomField>

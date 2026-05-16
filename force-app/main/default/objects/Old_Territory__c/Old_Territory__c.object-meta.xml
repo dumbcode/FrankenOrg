@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>Deprecated territory model from 2014 restructuring.</description>
+    <enableActivities>true</enableActivities>
+    <label>Old Territory</label>
+    <nameField>
+        <label>Old Territory Name</label>
+        <type>Text</type>
+    </nameField>
+    <pluralLabel>Old Territories</pluralLabel>
+    <sharingModel>ReadWrite</sharingModel>
+</CustomObject>

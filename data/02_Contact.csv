@@ -1,0 +1,81 @@
+FirstName,LastName,Email,Phone,MobilePhone,Title,Department,AccountId,LeadSource,MailingStreet,MailingCity,MailingCountry,Legacy_Contact_ID__c,Old_Segment__c,Temp_Notes__c,Migration_Flag__c
+James,Anderson,,+1-555-100-0000,+1-555-200-0000,Director of Sales,Legacy Dept,,Partner Referral,0 Oak St,Seattle,United States,LEG-20000,Warm,,false
+Maria,Martinez,,+1-555-100-0001,+1-555-200-0001,Account Manager,Sales,,,1 Oak St,Seattle,United States,LEG-20001,Warm,,false
+Robert,Thompson,,+1-555-100-0002,+1-555-200-0002,Account Manager,Sales,,,2 Oak St,Seattle,United States,LEG-20002,Warm,,false
+Jennifer,Garcia,,+1-555-100-0003,+1-555-200-0003,Account Manager,Sales,,Partner Referral,3 Oak St,Seattle,United States,LEG-20003,Warm,,false
+Michael,Robinson,,+1-555-100-0004,+1-555-200-0004,Account Manager,Sales,,,4 Oak St,Seattle,United States,LEG-20004,Warm,,false
+Linda,Clark,,+1-555-100-0005,+1-555-200-0005,Director of Sales,Sales,,,5 Oak St,Seattle,United States,LEG-20005,Warm,,false
+David,Rodriguez,,+1-555-100-0006,+1-555-200-0006,Account Manager,Sales,,Partner Referral,6 Oak St,Seattle,United States,LEG-20006,Warm,,false
+Patricia,Lewis,,+1-555-100-0007,+1-555-200-0007,Account Manager,Sales,,,7 Oak St,Seattle,United States,LEG-20007,Warm,,false
+Richard,Lee,,+1-555-100-0008,+1-555-200-0008,Account Manager,Sales,,,8 Oak St,Seattle,United States,LEG-20008,Warm,,false
+Elizabeth,Walker,,+1-555-100-0009,+1-555-200-0009,Account Manager,Legacy Dept,,Partner Referral,9 Oak St,Seattle,United States,LEG-20009,Warm,,false
+Joseph,Hall,,+1-555-100-0010,+1-555-200-0010,Director of Sales,Sales,,,10 Oak St,Seattle,United States,LEG-20010,Warm,,false
+Susan,Allen,,+1-555-100-0011,+1-555-200-0011,Account Manager,Sales,,,11 Oak St,Seattle,United States,LEG-20011,Warm,,false
+Thomas,Young,,+1-555-100-0012,+1-555-200-0012,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],Partner Referral,12 Oak St,Seattle,United States,LEG-20012,Warm,,false
+Jessica,King,,+1-555-100-0013,+1-555-200-0013,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,13 Oak St,Seattle,United States,LEG-20013,Warm,,false
+Charles,Wright,,+1-555-100-0014,+1-555-200-0014,Account Manager,Sales,,,14 Oak St,Seattle,United States,LEG-20014,Warm,,false
+Sarah,Scott,sarah.scott@samplecorp.net,+1-555-100-0015,+1-555-200-0015,Director of Sales,Sales,[ACCOUNT_NAME: Acme Corporation],Partner Referral,15 Oak St,Seattle,United States,LEG-20015,Warm,,false
+James,Anderson,james.anderson@samplecorp.net,,,Manager,Sales,[ACCOUNT_NAME: Acme Corporation],Web,1 Main,Boston,United States,LEG-10016,,,false
+Maria,Martinez,maria.martinez@samplecorp.net,+1-555-100-0017,+1-555-200-0017,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,17 Oak St,Seattle,United States,LEG-20017,Warm,,false
+Robert,Thompson,robert.thompson@samplecorp.net,,,Manager,Sales,[ACCOUNT_NAME: Acme Corporation],Web,1 Main,Boston,United States,LEG-10018,,,false
+Jennifer,Garcia,jennifer.garcia@samplecorp.net,+1-555-100-0019,+1-555-200-0019,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,19 Oak St,Seattle,United States,LEG-20019,Warm,,false
+Michael,Robinson,michael.robinson@samplecorp.net,,,Manager,Sales,[ACCOUNT_NAME: Acme Corporation],Web,1 Main,Boston,United States,LEG-10020,,,false
+Linda,Clark,linda.clark@samplecorp.net,+1-555-100-0021,+1-555-200-0021,Account Manager,Sales,,Partner Referral,21 Oak St,Seattle,United States,LEG-20021,Warm,,false
+David,Rodriguez,david.rodriguez@samplecorp.net,,,Manager,Sales,[ACCOUNT_NAME: Acme Corporation],Web,1 Main,Boston,United States,LEG-10022,,,false
+Patricia,Lewis,patricia.lewis@samplecorp.net,+1-555-100-0023,+1-555-200-0023,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,23 Oak St,Seattle,United States,LEG-20023,Warm,,false
+Richard,Lee,richard.lee@samplecorp.net,,,Manager,Sales,[ACCOUNT_NAME: Acme Corporation],Web,1 Main,Boston,United States,LEG-10024,,,false
+Elizabeth,Walker,noemail@noemail.com,+1-555-100-0025,+1-555-200-0025,Director of Sales,Sales,[ACCOUNT_NAME: Acme Corporation],,25 Oak St,Seattle,United States,LEG-20025,Warm,,false
+Joseph,Hall,donotuse@legacy.com,+1-555-100-0026,+1-555-200-0026,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,26 Oak St,Seattle,United States,LEG-20026,Warm,,false
+Susan,Allen,fake@example.com,+1-555-100-0027,+1-555-200-0027,Account Manager,Legacy Dept,[ACCOUNT_NAME: Acme Corporation],Partner Referral,27 Oak St,Seattle,United States,LEG-20027,Warm,,false
+Thomas,Young,test@test.com,+1-555-100-0028,+1-555-200-0028,Account Manager,Sales,,,28 Oak St,Seattle,United States,LEG-20028,Warm,,false
+Jessica,King,noemail@noemail.com,+1-555-100-0029,+1-555-200-0029,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,29 Oak St,Seattle,United States,LEG-20029,Warm,,false
+Charles,Wright,donotuse@legacy.com,+1-555-100-0030,+1-555-200-0030,Director of Sales,Sales,[ACCOUNT_NAME: Acme Corporation],Partner Referral,30 Oak St,Seattle,United States,LEG-20030,Warm,,false
+Sarah,Scott,fake@example.com,+1-555-100-0031,+1-555-200-0031,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,31 Oak St,Seattle,United States,LEG-20031,Warm,,false
+James,Anderson,test@test.com,+1-555-100-0032,+1-555-200-0032,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,32 Oak St,Seattle,United States,LEG-20032,Warm,,false
+Unknown,Martinez,maria.martinez@samplecorp.net,+1-555-100-0033,+1-555-200-0033,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],Partner Referral,33 Oak St,Seattle,United States,LEG-20033,Warm,,false
+Test,Thompson,robert.thompson@samplecorp.net,+1-555-100-0034,+1-555-200-0034,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,34 Oak St,Seattle,United States,LEG-20034,Warm,,false
+TBD,Garcia,jennifer.garcia@samplecorp.net,+1-555-100-0035,+1-555-200-0035,Director of Sales,Sales,,,35 Oak St,Seattle,United States,LEG-20035,Warm,,false
+Unknown,Robinson,michael.robinson@samplecorp.net,+1-555-100-0036,+1-555-200-0036,Account Manager,Legacy Dept,[ACCOUNT_NAME: Acme Corporation],Partner Referral,36 Oak St,Seattle,United States,LEG-20036,Warm,,false
+Test,Clark,linda.clark@samplecorp.net,+1-555-100-0037,+1-555-200-0037,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,37 Oak St,Seattle,United States,LEG-20037,Warm,,false
+David,Contact,david.rodriguez@samplecorp.net,+1-555-100-0038,+1-555-200-0038,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,38 Oak St,Seattle,United States,LEG-20038,Warm,,false
+Patricia,User,patricia.lewis@samplecorp.net,+1-555-100-0039,+1-555-200-0039,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],Partner Referral,39 Oak St,Seattle,United States,LEG-20039,Warm,,false
+Richard,Migration,richard.lee@samplecorp.net,+1-555-100-0040,+1-555-200-0040,Director of Sales,Sales,[ACCOUNT_NAME: Acme Corporation],,40 Oak St,Seattle,United States,LEG-20040,Warm,,false
+Elizabeth,Contact,elizabeth.walker@samplecorp.net,+1-555-100-0041,+1-555-200-0041,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,41 Oak St,Seattle,United States,LEG-20041,Warm,,false
+Joseph,User,joseph.hall@samplecorp.net,+1-555-100-0042,+1-555-200-0042,Account Manager,Sales,,Partner Referral,42 Oak St,Seattle,United States,LEG-20042,Warm,,false
+Susan,Allen,susan.allen@samplecorp.net,+1-555-100-0043,+1-555-200-0043,N/A,Sales,[ACCOUNT_NAME: Acme Corporation],,43 Oak St,Seattle,United States,LEG-20043,Warm,,false
+Thomas,Young,thomas.young@samplecorp.net,+1-555-100-0044,+1-555-200-0044,See old system,Sales,[ACCOUNT_NAME: Acme Corporation],,44 Oak St,Seattle,United States,LEG-20044,Warm,,false
+Jessica,King,jessica.king@samplecorp.net,+1-555-100-0045,+1-555-200-0045,N/A,Legacy Dept,[ACCOUNT_NAME: Acme Corporation],Partner Referral,45 Oak St,Seattle,United States,LEG-20045,Warm,,false
+Charles,Wright,charles.wright@samplecorp.net,+1-555-100-0046,+1-555-200-0046,Account Manager,Sales,,,46 Oak St,Seattle,United States,LEG-20046,Warm,,false
+Sarah,Scott,sarah.scott@samplecorp.net,+1-555-100-0047,+1-555-200-0047,Account Manager,Sales,,,47 Oak St,Seattle,United States,LEG-20047,Warm,,false
+James,Anderson,james.anderson@samplecorp.net,+1-555-100-0048,+1-555-200-0048,Account Manager,Sales,,Partner Referral,48 Oak St,Seattle,United States,LEG-20048,Warm,,false
+Maria,Martinez,maria.martinez@samplecorp.net,+1-555-100-0049,+1-555-200-0049,Account Manager,Sales,,,49 Oak St,Seattle,United States,LEG-20049,Warm,,false
+Robert,Thompson,robert.thompson@samplecorp.net,+1-555-100-0050,+1-555-200-0050,Director of Sales,Sales,,,50 Oak St,Seattle,United States,LEG-20050,Warm,,false
+Jennifer,Garcia,jennifer.garcia@samplecorp.net,+1-555-100-0051,+1-555-200-0051,Account Manager,Sales,,Partner Referral,51 Oak St,Seattle,United States,LEG-20051,Warm,,false
+Michael,Robinson,michael.robinson@samplecorp.net,+1-555-100-0052,+1-555-200-0052,Account Manager,Sales,,,52 Oak St,Seattle,United States,LEG-20052,Warm,,false
+Linda,Clark,linda.clark@samplecorp.net,+1-555-100-0053,+1-555-200-0053,Account Manager,Sales,,,53 Oak St,Seattle,United States,LEG-20053,Warm,,false
+David,Rodriguez,david.rodriguez@samplecorp.net,+1-555-100-0054,+1-555-200-0054,Account Manager,Legacy Dept,,Partner Referral,54 Oak St,Seattle,United States,LEG-20054,Warm,,false
+Patricia,Lewis,patricia.lewis@samplecorp.net,+1-555-100-0055,+1-555-200-0055,Director of Sales,Sales,,,55 Oak St,Seattle,United States,LEG-20055,Warm,,false
+Richard,Lee,richard.lee@samplecorp.net,+1-555-100-0056,+1-555-200-0056,Account Manager,Sales,,,56 Oak St,Seattle,United States,LEG-20056,Warm,,false
+Elizabeth,Walker,elizabeth.walker@samplecorp.net,+1-555-100-0057,+1-555-200-0057,Account Manager,Sales,,Partner Referral,57 Oak St,Seattle,United States,LEG-20057,Warm,,false
+Joseph,Hall,joseph.hall@samplecorp.net,+1-555-100-0058,+1-555-200-0058,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,58 Oak St,Seattle,United States,LEG-20058,Warm,,false
+Susan,Allen,susan.allen@samplecorp.net,+1-555-100-0059,+1-555-200-0059,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,59 Oak St,Seattle,United States,LEG-20059,Warm,,false
+Thomas,Young,thomas.young@samplecorp.net,+1-555-100-0060,+1-555-200-0060,Director of Sales,Sales,[ACCOUNT_NAME: Acme Corporation],Partner Referral,60 Oak St,Seattle,United States,LEG-20060,Warm,,false
+Jessica,King,jessica.king@samplecorp.net,+1-555-100-0061,+1-555-200-0061,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,61 Oak St,Seattle,United States,LEG-20061,Warm,,false
+Charles,Wright,charles.wright@samplecorp.net,+1-555-100-0062,+1-555-200-0062,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,62 Oak St,Seattle,United States,LEG-20062,Warm,,false
+Sarah,Scott,sarah.scott@samplecorp.net,+1-555-100-0063,+1-555-200-0063,Account Manager,Legacy Dept,,Partner Referral,63 Oak St,Seattle,United States,LEG-20063,Warm,,false
+James,Anderson,notanemail,+1-555-100-0064,+1-555-200-0064,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,64 Oak St,Seattle,United States,LEG-20064,Warm,,false
+Maria,Martinez,missing@,+1-555-100-0065,+1-555-200-0065,Director of Sales,Sales,[ACCOUNT_NAME: Acme Corporation],,65 Oak St,Seattle,United States,LEG-20065,Warm,,false
+Robert,Thompson,@nodomain.com,+1-555-100-0066,+1-555-200-0066,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],Partner Referral,66 Oak St,Seattle,United States,LEG-20066,Warm,,false
+Jennifer,Garcia,bad.email,+1-555-100-0067,+1-555-200-0067,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,67 Oak St,Seattle,United States,LEG-20067,Warm,,false
+Michael,Robinson,michael.robinson@samplecorp.net,+1-555-100-0068,+1-555-200-0068,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,68 Oak St,Seattle,United States,LEG-20068,Warm,,false
+Linda,Clark,linda.clark@samplecorp.net,+1-555-100-0069,+1-555-200-0069,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],Partner Referral,69 Oak St,Seattle,United States,LEG-20069,Warm,,false
+David,Rodriguez,david.rodriguez@samplecorp.net,+1-555-100-0070,+1-555-200-0070,Director of Sales,Sales,,,70 Oak St,Seattle,United States,LEG-20070,Warm,,false
+Patricia,Lewis,patricia.lewis@samplecorp.net,+1-555-100-0071,+1-555-200-0071,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,71 Oak St,Seattle,United States,LEG-20071,Warm,,false
+Richard,Lee,richard.lee@samplecorp.net,+1-555-100-0072,+1-555-200-0072,Account Manager,Legacy Dept,[ACCOUNT_NAME: Acme Corporation],Partner Referral,72 Oak St,Seattle,United States,LEG-20072,Warm,,false
+Elizabeth,Walker,elizabeth.walker@samplecorp.net,+1-555-100-0073,+1-555-200-0073,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,73 Oak St,Seattle,United States,LEG-20073,Warm,,false
+Joseph,Hall,joseph.hall@samplecorp.net,+1-555-100-0074,+1-555-200-0074,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,74 Oak St,Seattle,United States,LEG-20074,Warm,,false
+Susan,Allen,susan.allen@samplecorp.net,+1-555-100-0075,+1-555-200-0075,Director of Sales,Sales,[ACCOUNT_NAME: Acme Corporation],Partner Referral,75 Oak St,Seattle,United States,LEG-20075,Warm,,false
+Thomas,Young,thomas.young@samplecorp.net,+1-555-100-0076,+1-555-200-0076,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,76 Oak St,Seattle,United States,LEG-20076,Warm,,false
+Jessica,King,jessica.king@samplecorp.net,+1-555-100-0077,+1-555-200-0077,Account Manager,Sales,,,77 Oak St,Seattle,United States,LEG-20077,Warm,,false
+Charles,Wright,charles.wright@samplecorp.net,+1-555-100-0078,+1-555-200-0078,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],Partner Referral,78 Oak St,Seattle,United States,LEG-20078,Warm,,false
+Sarah,Scott,sarah.scott@samplecorp.net,+1-555-100-0079,+1-555-200-0079,Account Manager,Sales,[ACCOUNT_NAME: Acme Corporation],,79 Oak St,Seattle,United States,LEG-20079,Warm,,false

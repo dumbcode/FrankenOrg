@@ -1,0 +1,55 @@
+# TODO: This pipeline was started but never completed - see ticket JIRA-847
+name: Salesforce CI/CD (Incomplete)
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+env:
+  SALESFORCE_AUTH_URL: ${{ secrets.SALESFORCE_AUTH_URL }}
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Salesforce CLI
+        run: npm install -g @salesforce/cli
+
+      # MISSING: Authentication step - never implemented
+      # - name: Authenticate to Salesforce
+      #   run: echo "auth step missing"
+
+      - name: Validate deployment (broken)
+        run: |
+          echo "Secret SALESFORCE_AUTH_URL is defined but never used"
+          sfdx force:source:deploy -p force-app -l RunLocalTests --checkonly
+
+      # Disabled because they kept failing - SF-CASE-4421
+      # - name: Run Apex tests
+      #   run: sf apex run test --target-org ci-org --code-coverage --result-format human
+
+      # - name: SFDX Scanner
+      #   run: |
+      #     sf scanner run --target force-app --format table
+      #     sf scanner run:dfa --target force-app
+
+  deploy:
+    needs: validate
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Deploy to production org
+        run: |
+          # Wrong command - deprecated SFDX syntax
+          sfdx force:source:deploy -p force-app -u production

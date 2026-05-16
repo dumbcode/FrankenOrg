@@ -1,0 +1,101 @@
+Name,Industry,Type,AnnualRevenue,Phone,Website,BillingStreet,BillingCity,BillingState,BillingCountry,BillingPostalCode,Description,NumberOfEmployees,Legacy_Region__c,Old_Segment__c,Temp_Score__c,Migration_Status__c
+Acme Corporation,Technology,Customer,5000000,+1-555-000-0001,https://acme.com,100 Main St,San Francisco,CA,United States,94105,,500,Tier 1,Enterprise,85,Active
+ACME Corp,Technology,Customer,5000000,5550000002,https://acme.com,100 Main Street,San Francisco,CA,US,94105,,500,,,,
+acme corp,Tech,,,,,100 main,SF,CA,USA,,,50,,,,
+Acme Corp.,Technology,Customer,5000000,,,100 Main St,San Francisco,CA,,94105,,500,,,,
+Acme,,,,,,,,,United States,,,10,,,,
+Global Dynamics,Manufacturing,Customer,2500000,+1-555-000-0010,https://globaldynamics.com,200 Industrial Blvd,Detroit,MI,United States,48201,,1200,,,,
+Global Dynamics Inc,Manufacturing,Prospect,2500000,+1-555-000-0011,,200 Industrial Blvd,Detroit,MI,United States,48201,,1200,,,,
+Global Dynamics Inc.,,Customer,,,,,,,,,,,,,,
+Pinnacle Solutions,Consulting,Partner,800000,+1-555-000-0020,https://pinnaclesolutions.com,50 Consulting Way,Chicago,IL,United States,60601,,75,,,,
+Pinnacle Solutions LLC,Professional Services,Partner,800000,,,50 Consulting Way,Chicago,IL,United States,60601,,75,,,,
+PINNACLE SOLUTIONS,Consulting,Partner,800000,+1-555-000-0022,,50 Consulting Way,Chicago,IL,United States,60601,,75,,,,
+Meridian Health Systems,,Customer,3200000,+1-555-000-1011,https://www.meridianhealthsystems.com,111 Business Park,Boston,MA,United States,02111,,210,,,,Active
+First National Bank Group,,Customer,15000000,+1-555-000-1012,https://www.firstnationalbankgroup.com,112 Business Park,Boston,MA,United States,02112,,220,,,,Active
+Sunrise Retail Group,,Customer,4500000,+1-555-000-1013,https://www.sunriseretailgroup.com,113 Business Park,Boston,MA,United States,02113,,230,,,,Active
+Atlas Manufacturing Co,,Customer,6800000,+1-555-000-1014,https://www.atlasmanufacturingco.com,114 Business Park,Boston,MA,United States,02114,,240,,,,Active
+Vertex Software Inc,,Customer,9200000,+1-555-000-1015,https://www.vertexsoftwareinc.com,115 Business Park,Boston,MA,United States,02115,,250,,,,Active
+Pacific Logistics Ltd,,Prospect,2100000,+1-555-000-1016,https://www.pacificlogisticsltd.com,116 Business Park,Boston,MA,United States,02116,,260,,,,Active
+Summit Energy Partners,,Customer,11000000,+1-555-000-1017,https://www.summitenergypartners.com,117 Business Park,Boston,MA,United States,02117,,270,,,,Active
+Horizon Education Services,,Prospect,900000,+1-555-000-1018,https://www.horizoneducationservices.com,118 Business Park,Boston,MA,United States,02118,,280,,,,Active
+Cascade Pharmaceuticals,,Customer,7500000,+1-555-000-1019,https://www.cascadepharmaceuticals.com,119 Business Park,Boston,MA,United States,02119,,290,,,,Active
+Ironclad Security Solutions,,Partner,3400000,+1-555-000-1020,https://www.ironcladsecuritysolutions.com,120 Business Park,Boston,MA,United States,02120,,300,,,,Active
+Bluewave Media,,Prospect,1800000,+1-555-000-1021,https://www.bluewavemedia.com,121 Business Park,Boston,MA,United States,02121,,310,,,,Active
+Sterling Insurance Group,,Customer,12500000,+1-555-000-1022,https://www.sterlinginsurancegroup.com,122 Business Park,Boston,MA,United States,02122,,320,,,,Active
+Nova Biotech,,Prospect,5600000,+1-555-000-1023,https://www.novabiotech.com,123 Business Park,Boston,MA,United States,02123,,330,,,,Active
+Redwood Construction,,Customer,2900000,+1-555-000-1024,https://www.redwoodconstruction.com,124 Business Park,Boston,MA,United States,02124,,340,,,,Active
+Quantum Analytics,,Customer,4100000,+1-555-000-1025,https://www.quantumanalytics.com,125 Business Park,Boston,MA,United States,02125,,350,,,,Active
+Evergreen Foods,Retail,Customer,0,+1-555-000-1026,https://www.evergreenfoods.com,126 Business Park,Boston,MA,United States,02126,,360,,,,Active
+Metro Transit Authority,Government,Customer,0,+1-555-000-1027,https://www.metrotransitauthority.com,127 Business Park,Boston,MA,United States,02127,,370,,,,Active
+Lakeside Hospitality,Hospitality,Prospect,0,+1-555-000-1028,https://www.lakesidehospitality.com,128 Business Park,Boston,MA,United States,02128,,380,,,,Active
+Precision Aerospace,Manufacturing,Customer,0,+1-555-000-1029,https://www.precisionaerospace.com,129 Business Park,Boston,MA,United States,02129,,390,,,,Active
+Clearwater Utilities,Utilities,Customer,0,+1-555-000-1030,https://www.clearwaterutilities.com,130 Business Park,Boston,MA,United States,02130,,400,,,,Active
+Regional Partner 32,Professional Services,Partner,0,+1-555-000-0032,https://partner32.example.com,32 Commerce Dr,Austin,TX,N/A,78732,,82,,,,
+Regional Partner 33,Professional Services,Partner,0,+1-555-000-0033,https://partner33.example.com,33 Commerce Dr,Austin,TX,United States,78733,,83,,,,
+Regional Partner 34,Professional Services,Partner,0,+1-555-000-0034,https://partner34.example.com,34 Commerce Dr,Austin,TX,United States,78734,,84,,,,
+Regional Partner 35,Professional Services,Partner,0,+1-555-000-0035,https://partner35.example.com,35 Commerce Dr,Austin,TX,United States,78735,,85,,,,
+Regional Partner 36,Professional Services,Partner,0,+1-555-000-0036,https://partner36.example.com,36 Commerce Dr,Austin,TX,United States,78736,,86,,,,
+Regional Partner 37,Professional Services,Partner,870000,+1-555-000-0037,https://partner37.example.com,37 Commerce Dr,Austin,TX,N/A,78737,,87,,,,
+Regional Partner 38,Professional Services,Partner,880000,+1-555-000-0038,https://partner38.example.com,38 Commerce Dr,Austin,TX,N/A,78738,,88,,,,
+Regional Partner 39,Professional Services,Partner,890000,+1-555-000-0039,https://partner39.example.com,39 Commerce Dr,Austin,TX,N/A,78739,,89,,,,
+Regional Partner 40,Professional Services,Partner,900000,+1-555-000-0040,www.companyname.com,40 Commerce Dr,Austin,TX,N/A,78740,,90,,,,
+Regional Partner 41,Professional Services,Partner,910000,+1-555-000-0041,https://partner41.example.com,41 Commerce Dr,Austin,TX,N/A,78741,,91,,,,
+Regional Partner 42,Professional Services,Partner,920000,+1-555-000-0042,https://partner42.example.com,42 Commerce Dr,Austin,TX,N/A,78742,,92,,,,
+Regional Partner 43,Professional Services,Partner,930000,+1-555-000-0043,https://partner43.example.com,43 Commerce Dr,Austin,TX,N/A,78743,,93,,,,
+Regional Partner 44,Professional Services,Partner,940000,+1-555-000-0044,https://partner44.example.com,44 Commerce Dr,Austin,TX,N/A,78744,,94,,,,
+Regional Partner 45,Professional Services,Partner,950000,+1-555-000-0001,https://partner45.example.com,45 Commerce Dr,Austin,TX,United States,78745,,95,,,,
+Regional Partner 46,Professional Services,Partner,960000,5550000002,https://partner46.example.com,46 Commerce Dr,Austin,TX,United States,78746,,96,,,,
+Regional Partner 47,Professional Services,Partner,970000,(555) 000-0003,https://partner47.example.com,47 Commerce Dr,Austin,TX,United States,78747,,97,,,,
+Regional Partner 48,Professional Services,Partner,980000,555-000-0004,https://partner48.example.com,48 Commerce Dr,Austin,TX,N/A,78748,,98,,,,
+Regional Partner 49,Professional Services,Partner,990000,+1 555 000 0005,https://partner49.example.com,49 Commerce Dr,Austin,TX,United States,78749,,99,,,,
+  Tech Startup Co 49  ,Professional Services,Partner,1000000,+1-555-000-0050,https://partner50.example.com,50 Commerce Dr,Austin,TX,United States,78750,TBD,100,,,,
+  Tech Startup Co 50  ,Professional Services,Partner,1010000,+1-555-000-0051,https://partner51.example.com,51 Commerce Dr,Austin,TX,United States,78751,,101,,,,
+  Tech Startup Co 51  ,Professional Services,Partner,1020000,+1-555-000-0052,https://partner52.example.com,52 Commerce Dr,Austin,TX,United States,78752,,102,,,,
+Regional Partner 53,Professional Services,Partner,1030000,+1-555-000-0053,www.companyname.com,53 Commerce Dr,Austin,TX,United States,78753,,103,,,,
+Regional Partner 54,Professional Services,Partner,1040000,+1-555-000-0054,www.companyname.com,54 Commerce Dr,Austin,TX,United States,78754,,104,,,,
+Regional Partner 55,Professional Services,,1050000,+1-555-000-0055,https://partner55.example.com,55 Commerce Dr,Austin,TX,United States,78755,,105,,,,
+Regional Partner 56,Professional Services,,1060000,+1-555-000-0056,https://partner56.example.com,56 Commerce Dr,Austin,TX,N/A,78756,,106,,,,
+Regional Partner 57,Professional Services,,1070000,+1-555-000-0057,https://partner57.example.com,57 Commerce Dr,Austin,TX,United States,78757,,107,,,,
+Regional Partner 58,Professional Services,,1080000,+1-555-000-0058,https://partner58.example.com,58 Commerce Dr,Austin,TX,United States,78758,,108,,,,
+Regional Partner 59,Professional Services,,1090000,+1-555-000-0059,https://partner59.example.com,59 Commerce Dr,Austin,TX,United States,78759,,109,,,,
+Regional Partner 60,Professional Services,,1100000,+1-555-000-0060,www.companyname.com,60 Commerce Dr,Austin,TX,United States,78760,,110,,,,
+Regional Partner 61,Professional Services,,1110000,+1-555-000-0061,https://partner61.example.com,61 Commerce Dr,Austin,TX,United States,78761,,111,,,,
+Regional Partner 62,Professional Services,,1120000,+1-555-000-0062,https://partner62.example.com,62 Commerce Dr,Austin,TX,United States,78762,,112,,,,
+Regional Partner 63,Professional Services,,1130000,+1-555-000-0063,https://partner63.example.com,63 Commerce Dr,Austin,TX,United States,78763,,113,,,,
+Regional Partner 64,Professional Services,,1140000,+1-555-000-0064,https://partner64.example.com,64 Commerce Dr,Austin,TX,N/A,78764,,114,,,,
+Regional Partner 65,Professional Services,Partner,1150000,+1-555-000-0065,https://partner65.example.com,65 Commerce Dr,Austin,TX,United States,78765,TBD,115,,,,
+Regional Partner 66,Professional Services,Partner,1160000,+1-555-000-0066,https://partner66.example.com,66 Commerce Dr,Austin,TX,United States,78766,To be updated,116,,,,
+Regional Partner 67,Professional Services,Partner,1170000,+1-555-000-0067,https://partner67.example.com,67 Commerce Dr,Austin,TX,United States,78767,See old system,117,,,,
+Regional Partner 68,Professional Services,Partner,1180000,+1-555-000-0068,https://partner68.example.com,68 Commerce Dr,Austin,TX,United States,78768,TBD,118,,,,
+Regional Partner 69,Professional Services,Partner,1190000,+1-555-000-0069,https://partner69.example.com,69 Commerce Dr,Austin,TX,United States,78769,See old system,119,,,,
+Regional Partner 70,Professional Services,Partner,1200000,+1-555-000-0070,https://partner70.example.com,70 Commerce Dr,Austin,TX,United States,78770,,120,,,,
+Regional Partner 71,Professional Services,Partner,1210000,+1-555-000-0071,https://partner71.example.com,71 Commerce Dr,Austin,TX,United States,78771,,121,,,,
+Regional Partner 72,Professional Services,Partner,1220000,+1-555-000-0072,https://partner72.example.com,72 Commerce Dr,Austin,TX,N/A,78772,,122,,,,
+Regional Partner 73,Professional Services,Partner,1230000,+1-555-000-0073,https://partner73.example.com,73 Commerce Dr,Austin,TX,United States,78773,,123,,,,
+Regional Partner 74,Professional Services,Partner,1240000,+1-555-000-0074,https://partner74.example.com,74 Commerce Dr,Austin,TX,United States,78774,,124,,,,
+Regional Partner 75,Professional Services,Partner,1250000,+1-555-000-0075,https://partner75.example.com,75 Commerce Dr,Austin,TX,United States,78775,TBD,125,,,,
+Regional Partner 76,Professional Services,Partner,1260000,+1-555-000-0076,https://partner76.example.com,76 Commerce Dr,Austin,TX,United States,78776,,126,,,,
+Regional Partner 77,Professional Services,Partner,1270000,+1-555-000-0077,https://partner77.example.com,77 Commerce Dr,Austin,TX,United States,78777,,127,,,,
+Regional Partner 78,Professional Services,Partner,1280000,+1-555-000-0078,https://partner78.example.com,78 Commerce Dr,Austin,TX,United States,78778,,128,,,,
+Regional Partner 79,Professional Services,Partner,1290000,+1-555-000-0079,https://partner79.example.com,79 Commerce Dr,Austin,TX,United States,78779,,129,,,,
+Regional Partner 80,Professional Services,Partner,1300000,+1-555-000-0080,www.companyname.com,80 Commerce Dr,Austin,TX,N/A,78780,,130,,,,
+Regional Partner 81,Professional Services,Partner,1310000,+1-555-000-0081,https://partner81.example.com,81 Commerce Dr,Austin,TX,United States,78781,,131,,,,
+Regional Partner 82,Professional Services,Partner,1320000,+1-555-000-0082,https://partner82.example.com,82 Commerce Dr,Austin,TX,United States,78782,,132,,,,
+Regional Partner 83,Professional Services,Partner,1330000,+1-555-000-0083,https://partner83.example.com,83 Commerce Dr,Austin,TX,United States,78783,,133,,,,
+Regional Partner 84,Professional Services,Partner,1340000,+1-555-000-0084,https://partner84.example.com,84 Commerce Dr,Austin,TX,United States,78784,,134,,,,
+Regional Partner 85,Professional Services,Partner,1350000,+1-555-000-0085,https://partner85.example.com,85 Commerce Dr,Austin,TX,United States,78785,,135,,,,
+Regional Partner 86,Professional Services,Partner,1360000,+1-555-000-0086,https://partner86.example.com,86 Commerce Dr,Austin,TX,United States,78786,,136,,,,
+Regional Partner 87,Professional Services,Partner,1370000,+1-555-000-0087,https://partner87.example.com,87 Commerce Dr,Austin,TX,United States,78787,,137,,,,
+Regional Partner 88,Professional Services,Partner,1380000,+1-555-000-0088,https://partner88.example.com,88 Commerce Dr,Austin,TX,N/A,78788,,138,,,,
+Regional Partner 89,Professional Services,Partner,1390000,+1-555-000-0089,https://partner89.example.com,89 Commerce Dr,Austin,TX,United States,78789,,139,,,,
+Regional Partner 90,Professional Services,Partner,1400000,+1-555-000-0090,https://partner90.example.com,90 Commerce Dr,Austin,TX,United States,78790,,140,,,,
+Regional Partner 91,Professional Services,Partner,1410000,+1-555-000-0091,https://partner91.example.com,91 Commerce Dr,Austin,TX,United States,78791,,141,,,,
+Regional Partner 92,Professional Services,Partner,1420000,+1-555-000-0092,https://partner92.example.com,92 Commerce Dr,Austin,TX,United States,78792,,142,,,,
+Regional Partner 93,Professional Services,Partner,1430000,+1-555-000-0093,https://partner93.example.com,93 Commerce Dr,Austin,TX,United States,78793,,143,,,,
+Regional Partner 94,Professional Services,Partner,1440000,+1-555-000-0094,https://partner94.example.com,94 Commerce Dr,Austin,TX,United States,78794,,144,,,,
+Regional Partner 95,Professional Services,Partner,1450000,+1-555-000-0095,https://partner95.example.com,95 Commerce Dr,Austin,TX,United States,78795,,145,,,,
+Regional Partner 96,Professional Services,Partner,1460000,+1-555-000-0096,https://partner96.example.com,96 Commerce Dr,Austin,TX,N/A,78796,,146,,,,
+Regional Partner 97,Professional Services,Partner,1470000,+1-555-000-0097,https://partner97.example.com,97 Commerce Dr,Austin,TX,United States,78797,,147,,,,
+Regional Partner 98,Professional Services,Partner,1480000,+1-555-000-0098,https://partner98.example.com,98 Commerce Dr,Austin,TX,United States,78798,,148,,,,
+Regional Partner 99,Professional Services,Partner,1490000,+1-555-000-0099,https://partner99.example.com,99 Commerce Dr,Austin,TX,United States,78799,,149,,,,
+Regional Partner 100,Professional Services,Partner,1500000,+1-555-000-0100,www.companyname.com,100 Commerce Dr,Austin,TX,United States,78700,TBD,150,,,,

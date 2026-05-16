@@ -1,0 +1,31 @@
+Name,Source_System__c,Record_ID__c,Migration_Date__c,Status__c,Error_Message__c
+MIG-0000,ERP,REC-100000,2015-01-15,Success,
+MIG-0001,CRM,REC-100001,2016-02-15,Failed,Duplicate key violation
+MIG-0002,Ticketing,REC-100002,2017-03-15,Partial,
+MIG-0003,DataWarehouse,REC-100003,2018-04-15,Unknown,
+MIG-0004,ERP,REC-100004,2019-05-15,Success,
+MIG-0005,CRM,REC-100005,2020-06-15,Failed,Duplicate key violation
+MIG-0006,Ticketing,REC-100006,2021-07-15,Partial,
+MIG-0007,DataWarehouse,REC-100007,2022-08-15,Unknown,
+MIG-0008,ERP,REC-100008,2015-09-15,Success,
+MIG-0009,CRM,REC-100009,2016-10-15,Failed,Duplicate key violation
+MIG-0010,Ticketing,REC-100010,2017-11-15,Partial,
+MIG-0011,DataWarehouse,REC-100011,2018-12-15,Unknown,
+MIG-0012,ERP,REC-100012,2019-01-15,Success,
+MIG-0013,CRM,REC-100013,2020-02-15,Failed,Duplicate key violation
+MIG-0014,Ticketing,REC-100014,2021-03-15,Partial,
+MIG-0015,DataWarehouse,REC-100015,2022-04-15,Unknown,
+MIG-0016,ERP,REC-100016,2015-05-15,Success,
+MIG-0017,CRM,REC-100017,2016-06-15,Failed,Duplicate key violation
+MIG-0018,Ticketing,REC-100018,2017-07-15,Partial,
+MIG-0019,DataWarehouse,REC-100019,2018-08-15,Unknown,
+MIG-0020,ERP,REC-100020,2019-09-15,Success,
+MIG-0021,CRM,REC-100021,2020-10-15,Failed,Duplicate key violation
+MIG-0022,Ticketing,REC-100022,2021-11-15,Partial,
+MIG-0023,DataWarehouse,REC-100023,2022-12-15,Unknown,
+MIG-0024,ERP,REC-100024,2015-01-15,Success,
+MIG-0025,CRM,REC-100025,2016-02-15,Failed,Duplicate key violation
+MIG-0026,Ticketing,REC-100026,2017-03-15,Partial,
+MIG-0027,DataWarehouse,REC-100027,2018-04-15,Unknown,
+MIG-0028,ERP,REC-100028,2019-05-15,Success,
+MIG-0029,CRM,REC-100029,2020-06-15,Failed,Duplicate key violation

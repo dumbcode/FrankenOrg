@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldUpdates>
+        <fullName>WFU_Account_Legacy_Region_Tier1</fullName>
+        <field>Legacy_Region__c</field>
+        <literalValue>Tier 1</literalValue>
+        <name>WFU Account Legacy Region Tier1</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>WFU_Account_Temp_Score_100</fullName>
+        <field>Temp_Score__c</field>
+        <literalValue>100</literalValue>
+        <name>WFU Account Temp Score 100</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>WFU_Account_Unused_Flag_True</fullName>
+        <field>Unused_Flag__c</field>
+        <literalValue>1</literalValue>
+        <name>WFU Account Unused Flag True</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>WFR_Account_Industry_Update</fullName>
+        <actions>
+            <name>WFU_Account_Legacy_Region_Tier1</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <criteriaItems>
+            <field>Account.Industry</field>
+            <operation>equals</operation>
+            <value>Technology</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Account.Industry</field>
+            <operation>equals</operation>
+            <value>Financial Services</value>
+        </criteriaItems>
+        <description>Sets legacy region for key industries</description>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>WFR_Account_Missing_Phone_Alert</fullName>
+        <active>true</active>
+        <criteriaItems>
+            <field>Account.Phone</field>
+            <operation>equals</operation>
+        </criteriaItems>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>WFR_Account_Annual_Revenue_Score</fullName>
+        <actions>
+            <name>WFU_Account_Temp_Score_100</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <criteriaItems>
+            <field>Account.AnnualRevenue</field>
+            <operation>greaterThan</operation>
+            <value>1000000</value>
+        </criteriaItems>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>WFR_Account_Inactive_Flag</fullName>
+        <actions>
+            <name>WFU_Account_Unused_Flag_True</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>AND(NOT(ISPICKVAL(Type, &quot;Customer&quot;)), NOT(ISPICKVAL(Type, &quot;Partner&quot;)))</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>WFR_Account_Owner_Change_Task</fullName>
+        <active>true</active>
+        <criteriaItems>
+            <field>Account.Name</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <tasks>
+        <fullName>WFT_Account_Owner_Change_Review</fullName>
+        <assignedToType>owner</assignedToType>
+        <dueDateOffset>7</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <offsetFromField>Account.CreatedDate</offsetFromField>
+        <priority>Normal</priority>
+        <protected>false</protected>
+        <status>Not Started</status>
+        <subject>Review account after owner change</subject>
+    </tasks>
+</Workflow>
