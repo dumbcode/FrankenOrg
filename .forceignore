@@ -1,3 +1,5 @@
 # Uncomment when you want to exclude from deploy
 # **/profiles/**
 # **/workflows/**
+**/jsconfig.json
+**/.eslintrc.json

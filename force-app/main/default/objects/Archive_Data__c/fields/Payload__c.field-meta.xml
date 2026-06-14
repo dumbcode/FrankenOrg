@@ -4,5 +4,6 @@
     <label>Payload</label>
     <type>LongTextArea</type>
     <trackFeedHistory>false</trackFeedHistory>
+    <visibleLines>5</visibleLines>
     <length>131072</length>
 </CustomField>

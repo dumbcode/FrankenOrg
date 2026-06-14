@@ -5,4 +5,5 @@
     <type>LongTextArea</type>
     <trackFeedHistory>false</trackFeedHistory>
     <length>32768</length>
+    <visibleLines>5</visibleLines>
 </CustomField>
